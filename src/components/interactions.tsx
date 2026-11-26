@@ -50,7 +50,7 @@ export function Gallery(){
   return (
     <div className="gallery" role="region" aria-roledescription="carrossel" aria-label="Registros oficiais das aulas">
       <div className="gallery-frame">
-        <Image src={asset(`/images/${gallery[current].image}`)} alt={gallery[current].alt} fill sizes="(max-width: 700px) 90vw, 50vw"/>
+        <Image src={asset(`/images/${gallery[current].image}`)} alt={gallery[current].alt} fill sizes="(max-width: 700px) 90vw, 50vw" style={{objectPosition:gallery[current].position??'center 38%'}}/>
       </div>
       <div className="gallery-caption">
         <span>Dentro do Tesourinha</span>

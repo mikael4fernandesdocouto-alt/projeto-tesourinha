@@ -47,7 +47,7 @@ export function About({full=false}:{full?:boolean}){
     <section id="sobre" className="section container split about">
       <Reveal className="about-visual">
         <div className="about-photo">
-          <Image src={asset('/images/imagem-escova-576x1024.webp')} alt="Aula prática de escovação no Projeto Tesourinha" fill sizes="(max-width: 700px) 90vw, 42vw"/>
+          <Image src={asset('/images/turma-tesourinha-576x1024.webp')} alt="Turma do Projeto Tesourinha reunida em sala de aula" fill sizes="(max-width: 700px) 90vw, 42vw" style={{objectPosition:'center 45%'}}/>
         </div>
         <div className="about-note">
           <HeartHandshake size={27}/>
