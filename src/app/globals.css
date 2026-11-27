@@ -1095,6 +1095,70 @@ main:focus{outline:none}
 }
 
 .related h2{margin-bottom:30px}
+
+.guide-listing{padding-bottom:clamp(70px,8vw,110px)}
+.guide-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+.guide-card{
+  display:flex;
+  flex-direction:column;
+  min-height:310px;
+  padding:28px;
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  background:#fff;
+  transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+}
+.guide-card:hover{transform:translateY(-4px);border-color:var(--ink);box-shadow:0 16px 34px rgba(28,29,25,.08)}
+.guide-card>svg{color:var(--red);margin-bottom:26px}
+.guide-card h2,.guide-card h3{font-size:clamp(21px,2vw,27px);line-height:1.08;margin:10px 0 14px}
+.guide-card p{font-size:14px;line-height:1.65;color:var(--muted);margin-bottom:24px}
+.guide-card>a:last-child{display:flex;align-items:center;gap:7px;margin-top:auto;font-size:14px;font-weight:750}
+.guide-card>a:last-child:hover{color:var(--red-dark)}
+
+.guide-hero{
+  max-width:850px;
+  padding:clamp(24px,4vw,48px) 0 clamp(44px,6vw,76px);
+  border-bottom:1px solid var(--line);
+}
+.guide-hero h1{font-size:clamp(42px,5.6vw,70px);line-height:.98;max-width:18ch;margin-top:15px}
+.guide-hero .lead{max-width:66ch;margin-bottom:28px}
+.guide-information{grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr)}
+.guide-article>section{padding-bottom:38px;margin-bottom:38px;border-bottom:1px solid var(--line)}
+.guide-article>section:last-child{margin-bottom:0}
+.guide-article p{font-size:16px;line-height:1.78;margin-bottom:17px;max-width:72ch}
+.guide-article .topic-list{margin-top:22px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+.guide-aside{position:sticky;top:112px}
+.guide-aside>a:not(.button){display:flex;align-items:center;gap:6px;font-size:14px;font-weight:750;margin:18px 0}
+.guide-aside>a:not(.button):hover{color:var(--red-dark)}
+.guide-aside .button{display:flex;justify-content:center}
+.guide-faq details{border-top:1px solid var(--line);padding:17px 0}
+.guide-faq details:last-child{border-bottom:1px solid var(--line)}
+.guide-faq summary{cursor:pointer;font-weight:750;line-height:1.4}
+.guide-faq details p{font-size:14px;margin:12px 0 0;color:var(--muted)}
+.related-guides{padding:clamp(60px,8vw,100px) 0}
+.related-guides>h2{font-size:clamp(28px,3vw,38px);margin-bottom:28px}
+.related-guides .guide-card{min-height:260px}
+.course-guides{padding-top:clamp(60px,8vw,100px)}
+.course-guides>h2{font-size:clamp(28px,3vw,38px);margin:10px 0 28px}
+.course-guides .guide-card{min-height:245px}
+.guides-callout{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:36px;
+  margin-top:54px;
+  padding:clamp(28px,4vw,48px);
+  background:var(--paper);
+  border-radius:var(--radius);
+}
+.guides-callout h2{font-size:clamp(25px,3vw,36px);margin:9px 0}
+.guides-callout p{color:var(--muted)}
+.guides-callout .button{flex-shrink:0}
+
 .not-found{padding-block:clamp(150px,18vh,190px) 120px}
 .not-found p{margin:22px 0}
 
@@ -1115,6 +1179,7 @@ main:focus{outline:none}
   .course-body h3{font-size:20px}
   .footer-grid{gap:40px}
   .contact-page{gap:44px}
+  .guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
 @media(max-width:950px){
@@ -1290,6 +1355,16 @@ main:focus{outline:none}
   .course-information{grid-template-columns:1fr;gap:34px;padding-top:38px}
   .schedule-card{padding:22px}
   .related h2{font-size:28px}
+  .guide-grid{grid-template-columns:1fr}
+  .guide-card{min-height:0;padding:23px}
+  .guide-hero{padding-top:18px}
+  .guide-hero h1{font-size:clamp(38px,10vw,48px)}
+  .guide-information{grid-template-columns:1fr}
+  .guide-article .topic-list{grid-template-columns:1fr}
+  .guide-aside{position:static}
+  .guides-callout{align-items:flex-start;flex-direction:column;gap:24px;margin-top:38px}
+  .guides-callout .button{width:100%}
+  .related-guides{padding-block:60px}
   .sitemap-links{grid-template-columns:1fr;padding-bottom:60px}
   .prose{padding-bottom:60px}
   .not-found{padding-top:130px}
