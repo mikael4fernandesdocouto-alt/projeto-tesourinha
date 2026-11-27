@@ -202,22 +202,32 @@ main:focus{outline:none}
 /* ---------- Header ---------- */
 
 .site-header{
+  --header-bg:1;
+  --header-blur:14px;
+  --header-border:.18;
   position:fixed;
   top:0;
   left:0;
   right:0;
   z-index:100;
-  background:#fff;
+  background:rgba(255,255,255,var(--header-bg));
+  -webkit-backdrop-filter:blur(var(--header-blur));
+  backdrop-filter:blur(var(--header-blur));
   border-bottom:1px solid transparent;
-  transition:background .35s ease,border-color .35s ease,color .35s ease;
+  transition:border-color .25s ease,color .3s ease,box-shadow .25s ease;
 }
-.site-header.scrolled{border-bottom-color:var(--ink)}
-.site-header.hero-active{background:transparent;color:#fff;border-bottom-color:transparent}
+.site-header.scrolled{border-bottom-color:rgba(28,29,25,.18);box-shadow:0 8px 24px rgba(28,29,25,.06)}
+.site-header.hero-active{color:#fff;border-bottom-color:rgba(28,29,25,var(--header-border))}
 .site-header.hero-active .brand>span{color:#eae5e2}
 .site-header.hero-active .brand b{color:#fff}
 .site-header.hero-active .menu-toggle{background:transparent;border-color:#fff;color:#fff}
 .site-header.hero-active .menu-toggle:hover{background:rgba(255,255,255,.16)}
 .site-header.hero-active .nav-links>a:not(.button)::after{background:#ff8292}
+.site-header.hero-active.dark-header{color:var(--ink)}
+.site-header.hero-active.dark-header .brand>span{color:var(--muted)}
+.site-header.hero-active.dark-header .brand b{color:var(--ink)}
+.site-header.hero-active.dark-header .menu-toggle{background:#fff;border-color:var(--ink);color:var(--ink)}
+.site-header.hero-active.dark-header .nav-links>a:not(.button)::after{background:var(--red)}
 
 .nav-inner{
   height:88px;
