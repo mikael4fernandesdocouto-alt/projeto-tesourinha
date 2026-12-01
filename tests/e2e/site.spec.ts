@@ -59,13 +59,21 @@ test('páginas internas, canonical, imagens e links locais',async({page,request}
  const hrefs=await page.locator('a[href^="/"]').evaluateAll(as=>[...new Set(as.map(a=>a.getAttribute('href')!.split('#')[0]||'/'))]);for(const href of hrefs)expect((await request.get(href)).status(),href).toBe(200);
 });
 test('curso de corte exibe as seis técnicas e mídias enviadas',async({page})=>{
+ await page.goto('/cursos');
+ await expect(page.locator('.course-card').getByRole('heading',{name:'Curso particular de corte com Ivan Stringhi'})).toBeVisible();
  await page.goto('/cursos/seis-tecnicas-de-corte');
- await expect(page.getByRole('heading',{name:'6 técnicas de corte'})).toBeVisible();
+ await expect(page.getByRole('heading',{name:'Curso particular de corte com Ivan Stringhi',exact:true})).toBeVisible();
  await expect(page.locator('.topic-list li')).toHaveCount(6);
  await expect(page.locator('.course-reference-image img')).toHaveCount(1);
  await expect(page.locator('.course-video-card video')).toHaveCount(6);
  await expect(page.locator('.course-video-card source').first()).toHaveAttribute('type','video/mp4');
  await expect(page.locator('.course-video-card video').first()).toHaveAttribute('preload','metadata');
+ await expect(page.locator('.course-video-card video').first()).toHaveAttribute('poster',/seis-tecnicas-1\.webp/);
+ await expect(page.getByRole('heading',{name:'Construção do bob curto'})).toBeVisible();
+ await expect(page.getByRole('heading',{name:'Pixie texturizado: acabamento final'})).toBeVisible();
+ await expect(page.getByRole('heading',{name:'Três dias de prática intensiva'})).toBeVisible();
+ await expect(page.getByText('R$ 2.500')).toBeVisible();
+ await expect(page.getByRole('link',{name:'Quero saber mais'})).toHaveAttribute('href',/wa\.me/);
  await expect(page.getByText('Ivan Stringhi, sobre a prática da aluna')).toBeVisible();
 });
 test('sem overflow em 320, 390, 768, 1024 e 1440 pixels e movimento reduzido',async({page})=>{
