@@ -60,7 +60,7 @@ test('páginas internas, canonical, imagens e links locais',async({page,request}
 });
 test('curso de corte exibe as seis técnicas e mídias enviadas',async({page})=>{
  await page.goto('/cursos');
- await expect(page.locator('.course-card').getByRole('heading',{name:'6 técnicas de corte'})).toBeVisible();
+ await expect(page.locator('.course-card').getByRole('heading',{name:'Curso particular de corte com Ivan Stringhi'})).toBeVisible();
  await page.goto('/cursos/seis-tecnicas-de-corte');
  await expect(page.getByRole('heading',{name:'Curso particular de corte com Ivan Stringhi',exact:true})).toBeVisible();
  await expect(page.locator('.topic-list li')).toHaveCount(6);
