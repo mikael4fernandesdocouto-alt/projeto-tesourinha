@@ -51,6 +51,7 @@ export default async function CoursePage({params}:{params:Promise<{slug:string}>
       <span className="small-label">Demonstrações em vídeo</span>
       <h2 id="course-videos-title">Veja as técnicas em prática.</h2>
       <p>Registros enviados pela equipe do Projeto Tesourinha com demonstrações de corte em cabeças de treino.</p>
+      {c.videoQuote&&<blockquote><p>“{c.videoQuote}”</p><cite>Ivan Stringhi, sobre a prática da aluna</cite></blockquote>}
      </div>
      <div className="course-video-grid">{c.videos.map(video=><article className="course-video-card" key={video.video}>
       <video controls preload="metadata" playsInline aria-label={`${video.title}, duração ${video.duration}`}>

@@ -1080,6 +1080,14 @@ main:focus{outline:none}
 .course-videos-heading{max-width:660px;margin-bottom:clamp(28px,4vw,42px)}
 .course-videos-heading h2{font-size:clamp(30px,3.6vw,46px);margin:10px 0 16px}
 .course-videos-heading p{font-size:15px;line-height:1.65;max-width:56ch}
+.course-videos-heading blockquote{
+  margin:28px 0 0;
+  padding:18px 20px;
+  background:var(--pink);
+  border-left:3px solid var(--red);
+}
+.course-videos-heading blockquote p{color:var(--ink);font-family:var(--serif);font-size:20px;line-height:1.35}
+.course-videos-heading cite{display:block;margin-top:10px;color:var(--muted);font-size:12px;font-style:normal}
 .course-video-grid{
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));

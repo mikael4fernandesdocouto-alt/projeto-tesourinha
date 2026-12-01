@@ -63,9 +63,10 @@ test('curso de corte exibe as seis técnicas e mídias enviadas',async({page})=>
  await expect(page.getByRole('heading',{name:'6 técnicas de corte'})).toBeVisible();
  await expect(page.locator('.topic-list li')).toHaveCount(6);
  await expect(page.locator('.course-reference-image img')).toHaveCount(1);
- await expect(page.locator('.course-video-card video')).toHaveCount(3);
+ await expect(page.locator('.course-video-card video')).toHaveCount(6);
  await expect(page.locator('.course-video-card source').first()).toHaveAttribute('type','video/mp4');
  await expect(page.locator('.course-video-card video').first()).toHaveAttribute('preload','metadata');
+ await expect(page.getByText('Ivan Stringhi, sobre a prática da aluna')).toBeVisible();
 });
 test('sem overflow em 320, 390, 768, 1024 e 1440 pixels e movimento reduzido',async({page})=>{
  test.setTimeout(120000);
