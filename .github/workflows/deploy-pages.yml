@@ -33,7 +33,7 @@ jobs:
           GITHUB_PAGES: 'true'
           GITHUB_PAGES_BASE_PATH: /${{ github.event.repository.name }}
           NEXT_PUBLIC_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
-          SITE_INDEXABLE: 'false'
+          SITE_INDEXABLE: 'true'
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

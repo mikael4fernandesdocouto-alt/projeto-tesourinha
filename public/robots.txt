@@ -1,0 +1,6 @@
+# robots.txt - Projeto Tesourinha (GitHub Pages)
+# Permitir indexação / crawling para busca orgânica
+User-Agent: *
+Allow: /
+
+Sitemap: https://mikael4fernandesdocouto-alt.github.io/projeto-tesourinha/sitemap.xml
