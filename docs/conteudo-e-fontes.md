@@ -26,8 +26,8 @@ O sitemap de posts lista exatamente sete cursos e o artigo alheio. Nenhum curso 
 - Lash: https://curso-tesourinha.com.br/curso-de-lash-design-tecnica-express/ — 11h declaradas, duas aulas; horários com pausa somam 10h. Material para sala incluso segundo a fonte.
 - Sobrancelhas: https://curso-tesourinha.com.br/curso-de-design-de-sobrancelha/ — 12h declaradas, duas aulas; horários com pausa somam 10h.
 - Depilação: https://curso-tesourinha.com.br/curso-de-depilacao/ — 24h, oito semanas; terça 9h–12h. Preservados tópicos e lista de materiais.
-- Banho e tosa: https://curso-tesourinha.com.br/curso-de-caobeleireiro-banho-e-tosa-canina/ — 24h, oito aulas semanais, 13h–16h. Dia não informado. Material para sala incluso segundo a fonte.
-- Especialização: https://curso-tesourinha.com.br/curso-5-em-1-acelerador-de-carreira-especializacao-intensiva-para-profissionais/ — quatro dias, 10h–16h. Público: cabeleireiros e barbeiros; material preservado. A alegação genérica de certificado reconhecido não foi ampliada para reconhecimento por entidade específica.
+- Curso para Tosador completo: https://curso-tesourinha.com.br/curso-de-caobeleireiro-banho-e-tosa-canina/ — 24h, oito aulas semanais, 13h–16h. Dia não informado. Material para sala incluso segundo a fonte. O nome foi atualizado conforme pedido direto da equipe em 1º/12/2026.
+- 6 técnicas de corte: conteúdo, nome e referências visuais atualizados em 1º/12/2026 conforme orientação direta da equipe do Projeto Tesourinha. A formação combina cortes curtos, médios e longos, executados a seco e a molhado. Datas, horários, valores e materiais permanecem para confirmação.
 
 ## Informações institucionais
 

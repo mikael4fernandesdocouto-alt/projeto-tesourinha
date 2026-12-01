@@ -33,7 +33,7 @@ test('hero ocupa a tela e cabeçalho troca contraste ao sair e voltar',async({pa
 test('filtros e busca retornam cursos e recuperam lista vazia',async({page})=>{
  await page.goto('/cursos');await expect(page.locator('.course-card')).toHaveCount(7);
  await page.getByRole('button',{name:'Cuidados pet',exact:true}).click();await expect(page.locator('.course-card')).toHaveCount(1);
- await expect(page.locator('.course-card h3')).toHaveText('Banho e tosa canina');
+ await expect(page.locator('.course-card h3')).toHaveText('Curso para Tosador completo');
  await page.getByRole('button',{name:'Todos',exact:true}).click();await page.getByRole('textbox',{name:'Buscar curso'}).fill('inexistente');await expect(page.getByText('Nenhum curso encontrado')).toBeVisible();
  await page.getByRole('button',{name:'Ver todos os cursos'}).click();await expect(page.locator('.course-card')).toHaveCount(7);
 });
@@ -51,12 +51,18 @@ test('formulário valida e prepara link sem enviar dados',async({page})=>{
 });
 test('páginas internas, canonical, imagens e links locais',async({page,request})=>{
  test.setTimeout(120000);
- const routes=['/','/cursos','/nossa-historia','/depoimentos','/duvidas-frequentes','/contato','/politica-de-privacidade','/mapa-do-site',...['cabeleireiro','barbearia','lash-design','sobrancelhas','depilacao','banho-e-tosa','especializacao-5-em-1'].map(s=>'/cursos/'+s)];
+ const routes=['/','/cursos','/nossa-historia','/depoimentos','/duvidas-frequentes','/contato','/politica-de-privacidade','/mapa-do-site',...['cabeleireiro','barbearia','lash-design','sobrancelhas','depilacao','banho-e-tosa','seis-tecnicas-de-corte'].map(s=>'/cursos/'+s)];
  for(const path of routes){const response=await page.goto(path);expect(response?.status(),path).toBe(200);await expect(page.locator('h1')).toHaveCount(1);expect(await page.locator('link[rel=canonical]').getAttribute('href')).toContain(path);}
  expect((await request.get('/sitemap.xml')).status()).toBe(200);expect(await (await request.get('/robots.txt')).text()).toContain('Disallow: /');expect((await request.get('/nao-existe')).status()).toBe(404);
   await page.goto('/');await page.evaluate(async()=>{const images=Array.from(document.images);await Promise.all(images.map(im=>{im.loading='eager';return im.decode().catch(()=>{});}));});expect(await page.locator('img').evaluateAll(imgs=>imgs.filter(i=>getComputedStyle(i).display!=='none'&&!(i as HTMLImageElement).naturalWidth).map(i=>i.getAttribute('src')))).toEqual([]);
   await page.setViewportSize({width:390,height:844});await page.goto('/');await expect(page.locator('.hero-photo-mobile')).toBeVisible();expect(await page.locator('.hero-photo-mobile').evaluate((img:HTMLImageElement)=>img.decode().then(()=>img.naturalWidth))).toBeGreaterThan(0);
  const hrefs=await page.locator('a[href^="/"]').evaluateAll(as=>[...new Set(as.map(a=>a.getAttribute('href')!.split('#')[0]||'/'))]);for(const href of hrefs)expect((await request.get(href)).status(),href).toBe(200);
+});
+test('curso de corte exibe as seis técnicas e referências enviadas',async({page})=>{
+ await page.goto('/cursos/seis-tecnicas-de-corte');
+ await expect(page.getByRole('heading',{name:'6 técnicas de corte'})).toBeVisible();
+ await expect(page.locator('.topic-list li')).toHaveCount(6);
+ await expect(page.locator('.course-reference-image img')).toHaveCount(1);
 });
 test('sem overflow em 320, 390, 768, 1024 e 1440 pixels e movimento reduzido',async({page})=>{
  test.setTimeout(120000);

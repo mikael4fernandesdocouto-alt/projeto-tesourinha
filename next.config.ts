@@ -20,7 +20,8 @@ if (staticExport) {
   config.redirects = async () => [
     { source:'/blog',destination:'/cursos',permanent:true },
     ...['cabeleireiro','barbearia-intensivo-completo','lash-design-tecnica-express','design-de-sobrancelha','depilacao','caobeleireiro-banho-e-tosa-canina'].map((s,i)=>({source:`/curso-de-${s}`,destination:`/cursos/${['cabeleireiro','barbearia','lash-design','sobrancelhas','depilacao','banho-e-tosa'][i]}`,permanent:true})),
-    {source:'/curso-5-em-1-acelerador-de-carreira-especializacao-intensiva-para-profissionais',destination:'/cursos/especializacao-5-em-1',permanent:true},
+    {source:'/curso-5-em-1-acelerador-de-carreira-especializacao-intensiva-para-profissionais',destination:'/cursos/seis-tecnicas-de-corte',permanent:true},
+    {source:'/cursos/especializacao-5-em-1',destination:'/cursos/seis-tecnicas-de-corte',permanent:true},
     {source:'/category/curso-tesourinha',destination:'/cursos',permanent:true},
   ];
 }
