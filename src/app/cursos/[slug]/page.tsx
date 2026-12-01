@@ -38,15 +38,29 @@ export default async function CoursePage({params}:{params:Promise<{slug:string}>
     </div>
     <div className="course-cover"><Image src={asset(`/images/${c.image}`)} alt={`Imagem de referência do curso de ${c.name}`} fill priority sizes="(max-width:700px) 90vw, 45vw"/></div>
    </div>
-   {c.referenceImages?.length&&<section className="course-references">
-    <div>
-     <span className="small-label">Referência visual</span>
-     <h2>Cortes para inspirar a prática.</h2>
-     <p>Resultados de referência enviados pela equipe para apresentar a proposta desta formação.</p>
-    </div>
-    <div className="course-reference-grid">{c.referenceImages.map(image=><div className="course-reference-image" key={image.image}><Image src={asset(`/images/${image.image}`)} alt={image.alt} fill sizes="(max-width:700px) 90vw, 42vw"/></div>)}</div>
-   </section>}
-   <div className="course-information">
+    {c.referenceImages?.length&&<section className="course-references">
+     <div>
+      <span className="small-label">Referência visual</span>
+      <h2>Cortes para inspirar a prática.</h2>
+      <p>Resultados de referência enviados pela equipe para apresentar a proposta desta formação.</p>
+     </div>
+     <div className="course-reference-grid">{c.referenceImages.map(image=><div className="course-reference-image" key={image.image}><Image src={asset(`/images/${image.image}`)} alt={image.alt} fill sizes="(max-width:700px) 90vw, 42vw"/></div>)}</div>
+    </section>}
+    {c.videos?.length&&<section className="course-videos" aria-labelledby="course-videos-title">
+     <div className="course-videos-heading">
+      <span className="small-label">Demonstrações em vídeo</span>
+      <h2 id="course-videos-title">Veja as técnicas em prática.</h2>
+      <p>Registros enviados pela equipe do Projeto Tesourinha com demonstrações de corte em cabeças de treino.</p>
+     </div>
+     <div className="course-video-grid">{c.videos.map(video=><article className="course-video-card" key={video.video}>
+      <video controls preload="metadata" playsInline aria-label={`${video.title}, duração ${video.duration}`}>
+       <source src={asset(`/videos/${video.video}`)} type="video/mp4"/>
+       Seu navegador não oferece suporte à reprodução deste vídeo.
+      </video>
+      <div><h3>{video.title}</h3><p>{video.duration}</p></div>
+     </article>)}</div>
+    </section>}
+    <div className="course-information">
     <div>
      <h2>O que você vai aprender</h2>
      <ul className="topic-list">{c.topics.map(t=><li key={t}><Check size={18}/>{t}</li>)}</ul>

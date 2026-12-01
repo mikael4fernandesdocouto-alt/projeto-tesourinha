@@ -58,16 +58,19 @@ test('páginas internas, canonical, imagens e links locais',async({page,request}
   await page.setViewportSize({width:390,height:844});await page.goto('/');await expect(page.locator('.hero-photo-mobile')).toBeVisible();expect(await page.locator('.hero-photo-mobile').evaluate((img:HTMLImageElement)=>img.decode().then(()=>img.naturalWidth))).toBeGreaterThan(0);
  const hrefs=await page.locator('a[href^="/"]').evaluateAll(as=>[...new Set(as.map(a=>a.getAttribute('href')!.split('#')[0]||'/'))]);for(const href of hrefs)expect((await request.get(href)).status(),href).toBe(200);
 });
-test('curso de corte exibe as seis técnicas e referências enviadas',async({page})=>{
+test('curso de corte exibe as seis técnicas e mídias enviadas',async({page})=>{
  await page.goto('/cursos/seis-tecnicas-de-corte');
  await expect(page.getByRole('heading',{name:'6 técnicas de corte'})).toBeVisible();
  await expect(page.locator('.topic-list li')).toHaveCount(6);
  await expect(page.locator('.course-reference-image img')).toHaveCount(1);
+ await expect(page.locator('.course-video-card video')).toHaveCount(3);
+ await expect(page.locator('.course-video-card source').first()).toHaveAttribute('type','video/mp4');
+ await expect(page.locator('.course-video-card video').first()).toHaveAttribute('preload','metadata');
 });
 test('sem overflow em 320, 390, 768, 1024 e 1440 pixels e movimento reduzido',async({page})=>{
  test.setTimeout(120000);
  await page.emulateMedia({reducedMotion:'reduce'});
- for(const width of [320,390,768,1024,1440]){await page.setViewportSize({width,height:900});for(const path of ['/','/contato','/cursos/lash-design']){await page.goto(path);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),`${path} em ${width}`).toBe(true);}}
+ for(const width of [320,390,768,1024,1440]){await page.setViewportSize({width,height:900});for(const path of ['/','/contato','/cursos/lash-design','/cursos/seis-tecnicas-de-corte']){await page.goto(path);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),`${path} em ${width}`).toBe(true);}}
   await expect(page.locator('html')).toHaveCSS('scroll-behavior','auto');
   await page.goto('/');
   await expect(page.locator('.hero-photo-mobile')).toHaveCSS('animation-name','none');
