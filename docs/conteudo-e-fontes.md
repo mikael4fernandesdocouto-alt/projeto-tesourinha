@@ -27,7 +27,7 @@ O sitemap de posts lista exatamente sete cursos e o artigo alheio. Nenhum curso 
 - Sobrancelhas: https://curso-tesourinha.com.br/curso-de-design-de-sobrancelha/ — 12h declaradas, duas aulas; horários com pausa somam 10h.
 - Depilação: https://curso-tesourinha.com.br/curso-de-depilacao/ — 24h, oito semanas; terça 9h–12h. Preservados tópicos e lista de materiais.
 - Curso para Tosador completo: https://curso-tesourinha.com.br/curso-de-caobeleireiro-banho-e-tosa-canina/ — 24h, oito aulas semanais, 13h–16h. Dia não informado. Material para sala incluso segundo a fonte. O nome foi atualizado conforme pedido direto da equipe em 1º/12/2026.
-- Curso particular de corte com Ivan Stringhi: conteúdo, nome, referências visuais e seis demonstrações em vídeo atualizados em 1º/12/2026 conforme orientação direta da equipe do Projeto Tesourinha. Os três vídeos mais recentes mostram cortes curtos feitos por uma aluna e são acompanhados por uma observação de Ivan sobre a facilidade demonstrada durante a prática. A oferta apresenta três dias de formação, seis cortes, treinamento final, quatro perucas naturais fornecidas e investimento informado de R$ 2.500. A formação combina cortes curtos, médios e longos, executados a seco e a molhado.
+- Curso particular de corte com Ivan Stringhi: conteúdo, nome, referências visuais e sete demonstrações em vídeo atualizados em 1º e 2/12/2026 conforme orientação direta da equipe do Projeto Tesourinha. Os vídeos mostram orientação de Ivan, prática da aluna, resultados de cortes curtos e ângulos de elevação aplicados ao corte longo. A oferta apresenta três dias de formação, seis cortes, treinamento final, quatro perucas naturais fornecidas e investimento informado de R$ 2.500.
 
 ## Informações institucionais
 
@@ -43,7 +43,7 @@ As redes sociais são destinos publicados pelo próprio site: Facebook /Tesourin
 
 ## Imagens e depoimentos
 
-Logotipo oficial multicolorido preservado. Vermelho é escolha de destaque coerente com parte da marca, não alegação de manual oficial. Fotografias de aula e fundador foram inspecionadas visualmente e baixadas da biblioteca pública. Imagens ilustrativas dos cursos também vêm do site; não são apresentadas como prova de serem alunos. As duas referências visuais, os seis vídeos do curso de seis técnicas e a observação sobre a prática da aluna foram enviados diretamente por Ivan Stringhi no WhatsApp em 1º/12/2026. Lista exata de origens em asset-sources.json.
+Logotipo oficial multicolorido preservado. Vermelho é escolha de destaque coerente com parte da marca, não alegação de manual oficial. Fotografias de aula e fundador foram inspecionadas visualmente e baixadas da biblioteca pública. Imagens ilustrativas dos cursos também vêm do site; não são apresentadas como prova de serem alunos. As duas referências visuais, os sete vídeos da formação e a observação sobre a prática da aluna foram enviados diretamente por Ivan Stringhi no WhatsApp em 1º e 2/12/2026. Lista exata de origens em asset-sources.json.
 
 A página de depoimentos exibe avaliações via Trustindex. Como a autorização de republicação de nomes, retratos e falas não foi fornecida, esta versão não copia essas avaliações. O carrossel reúne fotografias oficiais; os depoimentos são acessíveis na fonte. Validar direitos das fotos e autorização antes de divulgação externa.
 
